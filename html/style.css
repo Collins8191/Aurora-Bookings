@@ -1,0 +1,135 @@
+body{background-image: url(ximages/code1);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+
+}
+img{
+    width: 100px;
+    border-radius: 50px;
+    
+}
+h1{
+    background: linear-gradient( skyblue,lightgreen);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+    background-size: cover;
+    text-shadow: 0px 5px 5px red;
+}
+
+h1:hover{
+    box-shadow: 5px 5px 5px black;
+}
+    
+
+    
+    
+
+p{
+    background: linear-gradient( skyblue,lightgreen);
+    border-style: double;
+    border-color: gold;
+    border-radius: 10px;
+    padding-left: 10px;
+
+}
+
+#box1{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+
+    animation: myslide;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 0s; 
+
+    @keyframes myslide {
+        from{margin-left:100%; }
+        to{margin-left:0%;}
+     }
+
+
+}
+#box2{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+}
+#box3{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+}
+#box4{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+}
+button:hover{
+    background-color: lawngreen;
+}
+a:link{
+    background-color: lawngreen;
+}
+a:visited{
+    background-color: yellowgreen;
+}
+a:hover{
+    background-color: grey;
+}
+#collo{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+
+    animation: myslide;
+    animation-play-state: running;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-out;
+    animation-delay: 0s; 
+}
+
+    @keyframes myslide {
+        from{margin-left:100%; }
+        to{margin-left:0%;}
+     } 
+
+
+#mlocco{
+    border: 2px solid;
+    width: 100px;
+    height: 100px;
+    font-size: 30px;
+    text-align: center;
+    background-color: tomato;
+
+
+}
+
+    @keyframes myColorChange{
+        20%{background-color: orange;}
+        40%{background-color: yellow;}
+        60%{background-color: green;}
+        80%{background-color: blue;}
+        100%{background-color: purple;}
+     }
+
